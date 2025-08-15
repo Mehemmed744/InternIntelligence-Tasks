@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "FrontendOfWebsite\\FrontendOfWebsite.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Presentation\\SmallTranslateProjectAPI.API\\SmallTranslateProjectAPI.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\bin\Debug\net8.0\SmallTranslateProjectApi.Infrastructure.deps.json
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\bin\Debug\net8.0\SmallTranslateProjectApi.Infrastructure.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\bin\Debug\net8.0\SmallTranslateProjectApi.Infrastructure.pdb
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\bin\Debug\net8.0\SmallTranslateProjectApi.Application.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\bin\Debug\net8.0\SmallTranslateProjectApi.Domain.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\bin\Debug\net8.0\SmallTranslateProjectApi.Application.pdb
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\bin\Debug\net8.0\SmallTranslateProjectApi.Domain.pdb
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\obj\Debug\net8.0\SmallTranslateProjectApi.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\obj\Debug\net8.0\SmallTranslateProjectApi.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\obj\Debug\net8.0\SmallTranslateProjectApi.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\obj\Debug\net8.0\SmallTranslateProjectApi.Infrastructure.AssemblyInfo.cs
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\obj\Debug\net8.0\SmallTranslateProjectApi.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\obj\Debug\net8.0\SmallTra.6D75C03C.Up2Date
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\obj\Debug\net8.0\SmallTranslateProjectApi.Infrastructure.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\obj\Debug\net8.0\refint\SmallTranslateProjectApi.Infrastructure.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\obj\Debug\net8.0\SmallTranslateProjectApi.Infrastructure.pdb
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Infrastructure\SmallTranslateProjectApi.Infrastructure\obj\Debug\net8.0\ref\SmallTranslateProjectApi.Infrastructure.dll

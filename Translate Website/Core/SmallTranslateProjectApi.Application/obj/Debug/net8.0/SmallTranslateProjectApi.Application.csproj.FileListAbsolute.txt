@@ -1,0 +1,15 @@
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\bin\Debug\net8.0\SmallTranslateProjectApi.Application.deps.json
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\bin\Debug\net8.0\SmallTranslateProjectApi.Application.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\bin\Debug\net8.0\SmallTranslateProjectApi.Application.pdb
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\bin\Debug\net8.0\SmallTranslateProjectApi.Domain.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\bin\Debug\net8.0\SmallTranslateProjectApi.Domain.pdb
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\obj\Debug\net8.0\SmallTranslateProjectApi.Application.csproj.AssemblyReference.cache
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\obj\Debug\net8.0\SmallTranslateProjectApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\obj\Debug\net8.0\SmallTranslateProjectApi.Application.AssemblyInfoInputs.cache
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\obj\Debug\net8.0\SmallTranslateProjectApi.Application.AssemblyInfo.cs
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\obj\Debug\net8.0\SmallTranslateProjectApi.Application.csproj.CoreCompileInputs.cache
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\obj\Debug\net8.0\SmallTra.781F7366.Up2Date
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\obj\Debug\net8.0\SmallTranslateProjectApi.Application.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\obj\Debug\net8.0\refint\SmallTranslateProjectApi.Application.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\obj\Debug\net8.0\SmallTranslateProjectApi.Application.pdb
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Application\obj\Debug\net8.0\ref\SmallTranslateProjectApi.Application.dll

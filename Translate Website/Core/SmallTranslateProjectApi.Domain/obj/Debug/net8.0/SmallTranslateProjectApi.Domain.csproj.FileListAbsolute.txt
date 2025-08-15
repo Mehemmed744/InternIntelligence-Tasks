@@ -1,0 +1,11 @@
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\bin\Debug\net8.0\SmallTranslateProjectApi.Domain.deps.json
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\bin\Debug\net8.0\SmallTranslateProjectApi.Domain.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\bin\Debug\net8.0\SmallTranslateProjectApi.Domain.pdb
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\obj\Debug\net8.0\SmallTranslateProjectApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\obj\Debug\net8.0\SmallTranslateProjectApi.Domain.AssemblyInfoInputs.cache
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\obj\Debug\net8.0\SmallTranslateProjectApi.Domain.AssemblyInfo.cs
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\obj\Debug\net8.0\SmallTranslateProjectApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\obj\Debug\net8.0\SmallTranslateProjectApi.Domain.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\obj\Debug\net8.0\refint\SmallTranslateProjectApi.Domain.dll
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\obj\Debug\net8.0\SmallTranslateProjectApi.Domain.pdb
+C:\Users\mehem\source\repos\SmallTranslateProjectApi\Core\SmallTranslateProjectApi.Domain\obj\Debug\net8.0\ref\SmallTranslateProjectApi.Domain.dll

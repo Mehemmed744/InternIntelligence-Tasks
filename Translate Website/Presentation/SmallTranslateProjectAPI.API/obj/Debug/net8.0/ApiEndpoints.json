@@ -1,0 +1,102 @@
+[
+  {
+    "ContainingType": "SmallTranslateProjectAPI.API.Controllers.InvokeTranslateApi",
+    "Method": "InvokeexternalAPI",
+    "RelativePath": "api/InvokeTranslateApi",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "translateRequest",
+        "Type": "SmallTranslateProjectApi.Domain.Entities.TranslateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmallTranslateProjectAPI.API.Controllers.TranslateController",
+    "Method": "GetTranslate",
+    "RelativePath": "api/Translate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmallTranslateProjectAPI.API.Controllers.TranslateController",
+    "Method": "PostTranslate",
+    "RelativePath": "api/Translate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "translate",
+        "Type": "SmallTranslateProjectApi.Domain.Entities.Translate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmallTranslateProjectAPI.API.Controllers.UsersController",
+    "Method": "GetAllUser",
+    "RelativePath": "api/Users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmallTranslateProjectAPI.API.Controllers.UsersController",
+    "Method": "AddUser",
+    "RelativePath": "api/Users",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userDto",
+        "Type": "SmallTranslateProjectAPI.API.DtoforUI.UserDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmallTranslateProjectAPI.API.Controllers.UsersController",
+    "Method": "GetUser",
+    "RelativePath": "api/Users/Getbycondition",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "SmallTranslateProjectAPI.API.DtoforUI.UserDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmallTranslateProjectAPI.API.Controllers.UsersController",
+    "Method": "GetbyidUser",
+    "RelativePath": "api/Users/GetByID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
